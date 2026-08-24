@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visa Solutions 4 U | Chandigarh's Trusted Immigration Consultants</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif']
+                    },
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .accordion-content { display: none; }
+        .accordion-active .accordion-content { display: block; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Urgency Bar -->
+    <div class="bg-primary text-white py-2 px-4 text-center text-sm font-medium">
+        <span>Rated 4.9★ on Google Maps (120+ Reviews)</span>
+        <span class="mx-2 opacity-50">|</span>
+        <a href="tel:+919551134000" class="hover:underline">Call for expert advice: +91 95511 34000</a>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 bg-white/95 backdrop-blur shadow-sm z-50">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold font-heading text-primary">VisaSolutions4U</div>
+            <div class="hidden md:flex gap-8 font-medium">
+                <a href="#services" class="hover:text-primary transition">Services</a>
+                <a href="#about" class="hover:text-primary transition">Why Us</a>
+                <a href="#faq" class="hover:text-primary transition">FAQ</a>
+            </div>
+            <a href="#booking" class="bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-800 transition">Book Consultation</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <div class="inline-flex items-center gap-2 bg-yellow-100 text-yellow-800 px-4 py-1 rounded-full text-sm font-bold mb-6">
+                <span>Verified 4.9★ Excellence</span>
+            </div>
+            <h1 class="text-5xl md:text-6xl font-extrabold font-heading text-gray-900 leading-tight mb-6">
+                Your Passport to a <span class="text-primary">Global Future</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                Expert immigration guidance from Sector 17-C, Chandigarh. We streamline complex visa processes, ensuring your transition abroad is smooth, compliant, and successful.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#booking" class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-center hover:bg-blue-800 transition shadow-lg">Schedule Consultation</a>
+                <a href="https://wa.me/919551134000?text=Hello%20Visa%20Solutions%204%20U,%20I%20want%20to%20inquire%20about%20your%20services." class="border-2 border-gray-200 px-8 py-4 rounded-xl font-bold text-center hover:bg-gray-50 transition">WhatsApp Inquiry</a>
+            </div>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow-2xl border border-gray-100">
+            <div class="space-y-6">
+                <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-2xl">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary text-xl">✓</div>
+                    <div>
+                        <div class="font-bold text-lg">98% Success Rate</div>
+                        <div class="text-sm text-gray-500">Case approval average</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-2xl">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary text-xl">24/7</div>
+                    <div>
+                        <div class="font-bold text-lg">VIP Support</div>
+                        <div class="text-sm text-gray-500">Dedicated assistance</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-gray-100 py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold font-heading text-center mb-16">Bespoke Visa Solutions</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                {[
+                    {t: 'Signature Strategy', d: 'Tailored roadmaps for complex visa applications.'},
+                    {t: 'Turnaround Package', d: 'End-to-end implementation & document auditing.'},
+                    {t: 'Enterprise Care', d: 'Corporate mobility & global staff relocation.'},
+                    {t: 'VIP 24/7 Support', d: 'Around-the-clock priority case management.'}
+                ].map(s => `
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition">
+                        <h3 class="text-xl font-bold mb-3">${s.t}</h3>
+                        <p class="text-gray-600 mb-6">${s.d}</p>
+                        <a href="#booking" class="text-primary font-bold hover:underline">Get Details →</a>
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="py-20 max-w-3xl mx-auto px-6">
+        <div class="bg-white shadow-2xl rounded-3xl p-8 md:p-12 border border-gray-100">
+            <h2 class="text-3xl font-bold mb-2">Request an Appointment</h2>
+            <p class="text-gray-600 mb-8">Fill the form below and our team will contact you within 2 business hours.</p>
+            <form id="contactForm" class="space-y-4">
+                <input type="text" placeholder="Full Name" required class="w-full p-4 border rounded-xl focus:ring-2 focus:ring-primary outline-none">
+                <input type="email" placeholder="Email Address" required class="w-full p-4 border rounded-xl focus:ring-2 focus:ring-primary outline-none">
+                <select class="w-full p-4 border rounded-xl focus:ring-2 focus:ring-primary outline-none">
+                    <option>Select Service</option>
+                    <option>Signature Consultation</option>
+                    <option>Turnaround Package</option>
+                    <option>Enterprise Care</option>
+                </select>
+                <button type="submit" class="w-full bg-primary text-white py-4 rounded-xl font-bold hover:bg-blue-800 transition">Submit Inquiry</button>
+            </form>
+            <div id="msg" class="hidden mt-6 p-4 bg-green-50 text-green-700 rounded-xl text-center font-medium">
+                Thank you! Your inquiry has been received. Our team will contact you shortly.
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 max-w-4xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+            <div class="accordion border rounded-xl p-6 bg-white">
+                <button class="w-full text-left font-bold text-lg flex justify-between items-center" onclick="this.parentElement.classList.toggle('accordion-active')">
+                    What is the success rate? <span>+</span>
+                </button>
+                <div class="accordion-content pt-4 text-gray-600">With over 120+ reviews and a 4.9 rating, we maintain a 98% success rate across most major visa categories.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 text-center">
+        <p class="mb-4">Sector 17-C, Chandigarh | contact@visasolutions4u.com</p>
+        <p>&copy; 2023 Visa Solutions 4 U. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('msg').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
